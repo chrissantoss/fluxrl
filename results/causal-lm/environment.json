@@ -1,0 +1,8 @@
+{
+  "python": "3.12.7",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "torch": "2.15.0",
+  "transformers": "5.24.1",
+  "cuda_build": null,
+  "cuda_available": false
+}

@@ -1,0 +1,22 @@
+{
+  "pyproject.toml": "4de259d2259e7714a64fdd12ec74d9a6dfa5aadc6253458fbff8c7400f128e6d",
+  "src/fluxrl/__init__.py": "0a475b50bde78a0b47d3d246ca20c55c5ccd1cc4dcb6fd1456e44df4dd224e19",
+  "src/fluxrl/cli.py": "2884fc7868399be461404451d2d56fc8ba7f7e934f69e42960599534ee21dce4",
+  "src/fluxrl/contracts.py": "2edb3052f2bca4672b78ccb2ea111bb760275276894157445988ad08e485d60b",
+  "src/fluxrl/training/__init__.py": "6382089da8f0ae1141b82b40228fc3c996a58a021786c1ce2912bfc204d62155",
+  "src/fluxrl/training/causal.py": "f882f30861755adbe163e663481a5239c5da78c060a57fc83425c44d97e786a0",
+  "src/fluxrl/training/causal_checkpoint.py": "86e5925402e1a510cf72c20caa7ead5405d230bf92daba2de9cb184ce486bc44",
+  "src/fluxrl/training/causal_smoke.py": "4decc774bf4f471b7d7784d8e7e5f69c5d1139bc22723b588122ed964d199218",
+  "src/fluxrl/training/checkpoint.py": "7dd7525a4196c096b52c7e6b8ca4bc88b043735baec29e27ebb8b40b157d558e",
+  "src/fluxrl/training/grpo.py": "8853e61988518b30fbe1d1ee1008fea858e90bf0fbc8071dc40807e99d11d436",
+  "src/fluxrl/training/trainer.py": "18f21dee31ae7dc7e47e709d86e81f1892a70707d3e11d5b37cd620774637ac0",
+  "tests/integration/test_causal_smoke.py": "e128148328ea3271d0ab8e242da6f53ba74e696e5ea22b604b0293dc7480d816",
+  "tests/integration/test_causal_training.py": "870b37f26c6acddc88206adac4cb9b770299aa6226ed90fce21dc89ec58056c2",
+  "tests/integration/test_training.py": "5c156ef7f2e919c1eeb6a11ce67bedff6f360c1970140ae508c8ad742f7ee9a3",
+  "tests/unit/test_causal.py": "2f11cc733957debf207a319b6554c3de621f6f31d47d9245252af56c1f61d799",
+  "tests/unit/test_cli.py": "ad69ce273691a1af5b96832d0f804a721ea07f580fb70026ea5fa8708c577708",
+  "tests/unit/test_contracts.py": "3b4797e64dc9ae32f6793c385372057eef9a0c900b5101d66768e514507fe09a",
+  "tests/unit/test_grpo.py": "447e54b4aa9e6612b72df541c9283cfe810bee57f7fe5dcff5b66523b23bffc8",
+  "tests/unit/test_grpo_sequences.py": "5b57e0aab4bf4eb06df821a0e1d66fc58e260b1f89263dce6a1dfd7cb7ee6d29",
+  "uv.lock": "8482f9779bbe88e17bf1444ac9f37c8f007a27fe2cbf3238014f11e2fa835702"
+}

@@ -1,0 +1,26 @@
+{
+  "scope": "CPU causal-LM training correctness smoke",
+  "seed": 7,
+  "model": "randomly initialized tiny GPT-2",
+  "pretrained_weights": false,
+  "tokenizer": "synthetic token IDs; no text tokenizer",
+  "reward": "1 if the first generated token ID is even, otherwise 0",
+  "reward_purpose": "toy reward to verify gradient plumbing; no quality claim",
+  "generation": {
+    "temperature": 1.0,
+    "filters": null,
+    "max_completion_tokens": 4
+  },
+  "completed_rounds": 2,
+  "policy_version": 2,
+  "trained_tokens": 60,
+  "gpu_integration_verified": false,
+  "runtime": {
+    "device": "cpu",
+    "pytorch": "2.15.0",
+    "torch_threads": 1
+  },
+  "checkpoint_path": "runs/causal-lm-verified-20261129/checkpoint.pt",
+  "metrics_path": "runs/causal-lm-verified-20261129/metrics.jsonl",
+  "summary_path": "runs/causal-lm-verified-20261129/summary.json"
+}

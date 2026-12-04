@@ -1,0 +1,12 @@
+{
+  "pyproject.toml": "73e50f6e5a01f34f022ff38f710a0f17e727b970dcf6f81b5d11a34cc3901dd1",
+  "uv.lock": "6891c94cbca3b55dd98592de4dc84dabe745ac8d6122a5dc1ceca0191ef2b937",
+  "configs/smoke.yaml": "40f1001802d41c9998cbc714ff8fc7a2f3825e0e63ef673c60245651a310666b",
+  "src/fluxrl/__init__.py": "0a475b50bde78a0b47d3d246ca20c55c5ccd1cc4dcb6fd1456e44df4dd224e19",
+  "src/fluxrl/cli.py": "547b2cc0fe659822225e398508dfc21cb3253184167b9fea7f2aa9f3a36123e5",
+  "src/fluxrl/contracts.py": "2edb3052f2bca4672b78ccb2ea111bb760275276894157445988ad08e485d60b",
+  "src/fluxrl/training/__init__.py": "6382089da8f0ae1141b82b40228fc3c996a58a021786c1ce2912bfc204d62155",
+  "src/fluxrl/training/checkpoint.py": "7dd7525a4196c096b52c7e6b8ca4bc88b043735baec29e27ebb8b40b157d558e",
+  "src/fluxrl/training/grpo.py": "60e427bf74b2b9b65789a5f57d06e1f581a15ba92864ae3b8f03e673174dd22e",
+  "src/fluxrl/training/trainer.py": "18f21dee31ae7dc7e47e709d86e81f1892a70707d3e11d5b37cd620774637ac0"
+}

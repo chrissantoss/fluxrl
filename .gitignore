@@ -1,0 +1,34 @@
+# Local Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Generated packages
+*.egg-info/
+build/
+dist/
+
+# Machine settings and private configuration
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Local experiments and generated model artifacts
+runs/
+*.pt
+*.pth
+*.safetensors
+*.engine
+*.onnx
+
+# Internal briefs, planning notes, and document backups
+/agent.md
+/adaptive-rl-gpu-runtime.md
+/docs/superpowers/
+.superpowers/

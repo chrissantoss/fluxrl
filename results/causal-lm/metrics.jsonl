@@ -1,0 +1,2 @@
+{"round": 1, "parameter_delta_l2": 0.06036050009901055, "loss": 1.4901161193847656e-08, "mean_reward": 0.625, "completions": 8, "trained_tokens": 32, "behavior_policy_version": 0, "policy_version": 1, "policy_lag": 0}
+{"round": 2, "parameter_delta_l2": 0.041933797046211, "loss": 1.4901161193847656e-08, "mean_reward": 0.625, "completions": 8, "trained_tokens": 28, "behavior_policy_version": 1, "policy_version": 2, "policy_lag": 0}

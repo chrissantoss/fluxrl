@@ -1,0 +1,14 @@
+{
+  "fluxrl": "0.1.0",
+  "python": "3.12.16",
+  "platform": "Linux-6.10.14-linuxkit-aarch64-with-glibc2.41",
+  "machine": "aarch64",
+  "torch": "2.15.0+cpu",
+  "cuda_build": null,
+  "cuda_available": false,
+  "cuda_device_count": 0,
+  "training_devices": [
+    "cpu"
+  ],
+  "gpu_integration_verified": false
+}

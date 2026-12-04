@@ -1,0 +1,42 @@
+{
+  "run_id": "b605140af7824e8a8a7dc223461ad3ff",
+  "config": {
+    "seed": 7,
+    "rounds": 80,
+    "prompts_per_round": 8,
+    "group_size": 16,
+    "learning_rate": 0.01,
+    "hidden_size": 32,
+    "beta": 0.01,
+    "clip_epsilon": 0.2,
+    "max_operand": 3,
+    "torch_threads": 1,
+    "device": "cpu"
+  },
+  "completed_rounds": 80,
+  "policy_version": 80,
+  "trained_tokens": 10240,
+  "initial_evaluation": {
+    "scope": "training_task",
+    "prompt_count": 16,
+    "expected_reward": 0.10035870969295502,
+    "greedy_accuracy": 0.0625
+  },
+  "final_evaluation": {
+    "scope": "training_task",
+    "prompt_count": 16,
+    "expected_reward": 0.9400501251220703,
+    "greedy_accuracy": 1.0
+  },
+  "checkpoint_path": "runs/milestone-1-verified/checkpoint.pt",
+  "metrics_path": "runs/milestone-1-verified/metrics.jsonl",
+  "summary_path": "runs/milestone-1-verified/summary.json",
+  "runtime": {
+    "fluxrl": "0.1.0",
+    "python": "3.12.7",
+    "pytorch": "2.15.0",
+    "platform": "macOS-26.5.2-arm64-arm-64bit",
+    "device": "cpu",
+    "torch_threads": 1
+  }
+}
